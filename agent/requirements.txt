@@ -1,0 +1,6 @@
+ollama
+langchain_ollama
+streamlit
+pydantic
+langchain_core
+langgraph
